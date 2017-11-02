@@ -1,4 +1,0 @@
-Create
-Retrieve
-Update
-Delete
