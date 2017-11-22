@@ -1,0 +1,1 @@
+https://app.pluralsight.com/player?name=cplusplus-11-from-scratch-m0&mode=live&clip=0&course=cplusplus-11-from-scratch&author=giovanni-dicanio
